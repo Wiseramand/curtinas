@@ -4,28 +4,28 @@ export const COLLECTIONS = [
     name: 'Cortinas',
     desc: 'Tecidos premium sob medida',
     count: 24,
-    img: 'https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=600&q=80',
+    img: '/images/curtina-linho.png',
   },
   {
     id: 'persiennas',
     name: 'Persiennas & Estores',
     desc: 'Controlo de luz moderno',
     count: 18,
-    img: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=600&q=80',
+    img: '/images/estore-romano.png',
   },
   {
     id: 'tapetes',
     name: 'Tapetes & Almofadas',
     desc: 'Conforto e elegância ao chão',
     count: 32,
-    img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80',
+    img: '/images/tapete-persa.png',
   },
   {
     id: 'papel',
     name: 'Papel de Parede',
     desc: 'Padrões exclusivos importados',
     count: 15,
-    img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80',
+    img: 'https://picsum.photos/seed/wallpaper/600/400',
   },
 ];
 
@@ -36,7 +36,7 @@ export const PRODUCTS = [
     desc: 'Tecido premium de linho belga. Disponível em 8 cores. Filtra a luz suavemente criando uma atmosfera quente e acolhedora.',
     price: 45000,
     badge: 'Mais Vendido',
-    img: 'https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=600&q=80',
+    img: '/images/curtina-linho.png',
   },
   {
     id: 2, cat: 'cortinas',
@@ -44,7 +44,7 @@ export const PRODUCTS = [
     desc: 'Veludo importado de alta densidade com barra dourada. Elegância máxima para salas e quartos de luxo.',
     price: 85000,
     badge: 'Premium',
-    img: 'https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80',
+    img: '/images/curtina-veludo.png',
   },
   {
     id: 3, cat: 'persiennas',
@@ -52,7 +52,7 @@ export const PRODUCTS = [
     desc: 'Tecido 100% blackout com mecanismo silencioso. Ideal para quartos. Design clean e contemporâneo.',
     price: 38000,
     badge: 'Novo',
-    img: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=600&q=80',
+    img: '/images/estore-romano.png',
   },
   {
     id: 4, cat: 'tapetes',
@@ -60,7 +60,7 @@ export const PRODUCTS = [
     desc: 'Fabricado à mão em lã natural, 200×300cm. Padrões únicos que duram gerações. Peça de colecção.',
     price: 120000,
     badge: 'Exclusivo',
-    img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80',
+    img: '/images/tapete-persa.png',
   },
   {
     id: 5, cat: 'cortinas',
@@ -68,7 +68,7 @@ export const PRODUCTS = [
     desc: 'Voile suíço ultra-suave que filtra a luz dourada sem bloquear a vista. Leveza e romantismo.',
     price: 28000,
     badge: null,
-    img: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80',
+    img: '/images/curtina-sheer.png',
   },
   {
     id: 6, cat: 'tapetes',
@@ -76,7 +76,7 @@ export const PRODUCTS = [
     desc: 'Set de 4 almofadas decorativas em tecido de seda com bordados artesanais. Cores neutras atemporais.',
     price: 32000,
     badge: null,
-    img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=600&q=80',
+    img: 'https://picsum.photos/seed/cushions/600/500',
   },
   {
     id: 7, cat: 'papel',
@@ -84,7 +84,7 @@ export const PRODUCTS = [
     desc: 'Estampa floral importada da Itália. Textura em relevo suave. Transforma qualquer divisão num jardim de luxo.',
     price: 18000,
     badge: 'Novo',
-    img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80',
+    img: 'https://picsum.photos/seed/wallpaper2/600/500',
   },
   {
     id: 8, cat: 'persiennas',
@@ -92,7 +92,7 @@ export const PRODUCTS = [
     desc: 'Sustentável e elegante. Bambu tratado com filtro UV. Cria ambientes orgânicos e contemporâneos.',
     price: 42000,
     badge: null,
-    img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?w=600&q=80',
+    img: 'https://picsum.photos/seed/bamboo/600/500',
   },
   {
     id: 9, cat: 'cortinas',
@@ -100,7 +100,7 @@ export const PRODUCTS = [
     desc: 'Blackout total com tecido jacquard geométrico. Sofisticação e funcionalidade num só produto.',
     price: 62000,
     badge: null,
-    img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80',
+    img: 'https://picsum.photos/seed/jacquard/600/500',
   },
 ];
 
@@ -160,42 +160,42 @@ export const GALLERY = [
     id: 1,
     title: 'Sala Principal — Talatona',
     tag: 'Sala de Estar',
-    img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?w=900&q=85',
+    img: '/images/hero-bg.png',
     size: 'large',
   },
   {
     id: 2,
     title: 'Suite Master — Miramar',
     tag: 'Quarto',
-    img: 'https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80',
+    img: '/images/curtina-veludo.png',
     size: 'small',
   },
   {
     id: 3,
     title: 'Escritório Executivo',
     tag: 'Escritório',
-    img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80',
+    img: 'https://picsum.photos/seed/office/600/500',
     size: 'small',
   },
   {
     id: 4,
     title: 'Sala de Jantar — Maianga',
     tag: 'Sala de Jantar',
-    img: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80',
+    img: '/images/curtina-sheer.png',
     size: 'small',
   },
   {
     id: 5,
     title: 'Quarto Infantil',
     tag: 'Quarto',
-    img: 'https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?w=600&q=80',
+    img: '/images/curtina-linho.png',
     size: 'small',
   },
   {
     id: 6,
     title: 'Penthouse — Ilha',
     tag: 'Sala de Estar',
-    img: 'https://images.unsplash.com/photo-1560185127-6a12a5f2e492?w=900&q=85',
+    img: 'https://picsum.photos/seed/penthouse/900/700',
     size: 'large',
   },
 ];

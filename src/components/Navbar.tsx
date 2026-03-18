@@ -34,15 +34,19 @@ export default function Navbar() {
         height: 72,
       }}>
         {/* Logo */}
-        <a href="#" style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-          <div style={{
-            width: 44, height: 44,
-            background: 'linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%)',
-            borderRadius: 4, display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '1.3rem', fontWeight: 700, color: 'var(--navy-deep)',
-            fontFamily: 'var(--font-display)',
-            flexShrink: 0,
-          }}>C&</div>
+        <a href="#" style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <img
+            src="/images/logo.jpg"
+            alt="Cortinas & Decor — Especialista do Lar"
+            style={{
+              height: 52,
+              width: 52,
+              objectFit: 'cover',
+              borderRadius: 6,
+              flexShrink: 0,
+              border: '1.5px solid rgba(184,149,62,0.35)',
+            }}
+          />
           <div>
             <div style={{
               fontFamily: 'var(--font-display)', fontSize: '1.05rem',

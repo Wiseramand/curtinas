@@ -13,13 +13,19 @@ export default function Hero() {
       position: 'relative', overflow: 'hidden',
       paddingTop: 72,
     }}>
-      {/* Background image */}
-      <div style={{
-        position: 'absolute', inset: 0, zIndex: 0,
-        backgroundImage: `url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?w=1600&q=85')`,
-        backgroundSize: 'cover', backgroundPosition: 'center right',
-        opacity: 0.22,
-      }} />
+      {/* Background image - local file */}
+      <img
+        src="/images/hero-bg.png"
+        alt=""
+        aria-hidden="true"
+        style={{
+          position: 'absolute', inset: 0, zIndex: 0,
+          width: '100%', height: '100%',
+          objectFit: 'cover', objectPosition: 'center right',
+          opacity: 0.55,
+          pointerEvents: 'none',
+        }}
+      />
 
       {/* Gradient overlay left */}
       <div style={{

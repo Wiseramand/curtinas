@@ -61,7 +61,7 @@ export default function Scheduling() {
             position: 'relative', zIndex: 1,
           }}>
             <img
-              src="https://images.unsplash.com/photo-1560185127-6a12a5f2e492?w=800&q=80"
+              src="/images/hero-bg.png"
               alt="Interior design consultation"
               style={{ width: '100%', height: 500, objectFit: 'cover', display: 'block' }}
             />
@@ -72,17 +72,31 @@ export default function Scheduling() {
               backdropFilter: 'blur(12px)',
               padding: '20px 24px', borderRadius: 4,
               border: '1px solid rgba(184,149,62,0.3)',
+              display: 'flex', alignItems: 'center', gap: 16,
             }}>
-              <div style={{
-                fontFamily: 'var(--font-display)',
-                fontSize: '1rem', color: 'var(--cream)',
-                marginBottom: 4,
-              }}>Visita domiciliária gratuita</div>
-              <div style={{
-                fontSize: '0.78rem', color: 'rgba(250,248,244,0.6)',
-                lineHeight: 1.6,
-              }}>
-                Medição, consultoria e orçamento sem compromisso. Seg–Sáb das 08h às 18h.
+              <img
+                src="/images/logo.jpg"
+                alt="Logo"
+                style={{
+                  width: 52, height: 52,
+                  objectFit: 'cover',
+                  borderRadius: 6,
+                  flexShrink: 0,
+                  border: '1.5px solid rgba(184,149,62,0.5)',
+                }}
+              />
+              <div>
+                <div style={{
+                  fontFamily: 'var(--font-display)',
+                  fontSize: '1rem', color: 'var(--cream)',
+                  marginBottom: 4,
+                }}>Visita domiciliária gratuita</div>
+                <div style={{
+                  fontSize: '0.78rem', color: 'rgba(250,248,244,0.6)',
+                  lineHeight: 1.6,
+                }}>
+                  Medição, consultoria e orçamento sem compromisso. Seg–Sáb das 08h às 18h.
+                </div>
               </div>
             </div>
           </div>
